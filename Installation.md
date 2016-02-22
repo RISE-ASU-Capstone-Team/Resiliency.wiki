@@ -1,6 +1,6 @@
 #Web-Server
 ##Python Libraries
-> Install Python libraries with pip install \<location\>/\<library\> 
+> Install Python libraries with **pip install \<location\>/\<library\>** 
 > \<location\> is optional and should only be used if you have a pre-compiled library such as psycopg2.
 
 * django
