@@ -1,6 +1,6 @@
 #Web-Server
 ##Python Libraries
-> Install Python libraries with pip install <location>/<library> 
+> Install Python libraries with pip install \<location\>/\<library\> 
 
 * django
 * djangorestframework
