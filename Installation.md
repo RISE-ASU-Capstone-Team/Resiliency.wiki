@@ -6,7 +6,7 @@
 * django
 * djangorestframework
 * psycopg2
-** Windows pre-compiled library found here<http://www.lfd.uci.edu/~gohlke/pythonlibs/>
+    * Windows pre-compiled library found [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
 #Database-Server
 ##Software
